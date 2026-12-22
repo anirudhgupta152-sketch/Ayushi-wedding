@@ -267,14 +267,6 @@ main{position:relative;z-index:1}
 .swatches{display:flex;gap:6px;flex-shrink:0}
 .swatches i{width:22px;height:22px;border-radius:50%;border:1.5px solid rgba(255,255,255,.7);box-shadow:0 2px 6px rgba(0,0,0,.3)}
 
-/* faq */
-.faq{margin-top:26px;text-align:left}
-.faq details{border:1px solid var(--line);border-radius:14px;margin-bottom:10px;background:rgba(255,255,255,.03);overflow:hidden}
-.faq summary{cursor:pointer;list-style:none;padding:14px 44px 14px 18px;font-weight:600;position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:'+';position:absolute;right:18px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:1.4rem;transition:transform .3s}
-.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
-.faq details p{padding:0 18px 16px;color:var(--muted)}
 
 /* families */
 .families{display:grid;grid-template-columns:1fr;gap:26px;margin-top:22px}
@@ -334,23 +326,7 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
 .fine ol{margin:12px 0 0 18px;font-size:.78rem;line-height:1.5;color:var(--muted)}
 .fine li{margin-bottom:4px}
 
-/* aunty */
-.aunty{margin-top:28px;padding:24px 18px;border-radius:20px;background:linear-gradient(160deg,#4a1d3f,#2b2266);border:1px solid var(--line)}
-.aunty .kicker{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
-.aunty h3{font-family:var(--script);font-weight:400;font-size:2rem;color:var(--gold-soft);margin:4px 0 12px}
-.aunty-screen{min-height:86px;display:grid;place-items:center;padding:14px;border-radius:14px;background:rgba(0,0,0,.3);border:1px dashed var(--line);font-size:1.15rem;font-style:italic}
-.aunty-screen.pop{animation:pop .35s ease}
-@keyframes pop{0%{transform:scale(.94)}60%{transform:scale(1.03)}100%{transform:scale(1)}}
-.aunty-meta{margin-top:10px;font-size:.8rem;color:var(--muted);min-height:1.2em}
 
-/* venues */
-.venues{display:grid;gap:18px;margin-top:28px}
-.venue{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:rgba(255,255,255,.03);text-align:center}
-.venue iframe{display:block;width:100%;height:220px;border:0;filter:saturate(.85)}
-.venue .vbody{padding:18px 18px 22px}
-.venue .for{font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
-.venue h3{font-size:1.3rem;font-weight:600;margin-top:4px}
-.venue p{color:var(--muted);font-size:.95rem}
 
 /* fx, music, toast */
 #fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
@@ -811,18 +787,6 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
 
 <div class="divider"></div>
 
-<!-- ================= GETTING THERE (built from CONFIG.events) ================= -->
-<section class="sec" id="venue">
-  <div class="reveal">
-    <h2>Getting There</h2>
-    <span class="flourish"></span>
-    <p class="lede">Google Maps knows the way. The baraat, historically, does not.</p>
-  </div>
-  <div class="venues reveal" id="venues"></div>
-</section>
-
-<div class="divider"></div>
-
 <!-- ================= DRESS CODE ================= -->
 <section class="sec" id="dress">
   <div class="reveal">
@@ -876,24 +840,6 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
 
 <div class="divider"></div>
 
-<!-- ================= AUNTY-O-METER ================= -->
-<section class="sec" id="aunty">
-  <div class="reveal">
-    <h2>The Aunty-o-Meter</h2>
-    <span class="flourish"></span>
-    <p class="lede">Every wedding has one. Find out what she'll ask you.</p>
-  </div>
-
-  <div class="aunty reveal">
-    <h3>Which question will you get asked?</h3>
-    <div class="aunty-screen" id="auntyQuote">Press the button. Brace yourself.</div>
-    <button class="pill solid" id="auntyBtn" type="button">Ask the aunty →</button>
-    <div class="aunty-meta" id="auntyMeta"></div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
 <!-- ================= EXCUSE GENERATOR (in EXCUSES in the script) ================= -->
 <section class="sec" id="excuses">
   <div class="reveal">
@@ -906,23 +852,6 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
     <p class="excuse-said" id="excuseSaid">"…"</p>
     <p class="excuse-verdict" id="excuseVerdict"></p>
     <button class="pill solid" id="excuseBtn" type="button">🤥 Give me an excuse</button>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- ================= FAQ ================= -->
-<section class="sec" id="faq">
-  <div class="reveal">
-    <h2>Things you're wondering</h2>
-    <span class="flourish"></span>
-  </div>
-  <div class="faq reveal">
-    <details><summary>Will there be food?</summary><p>It's an Indian wedding. The real question is whether you'll be able to walk afterwards.</p></details>
-    <details><summary>Is dancing compulsory?</summary><p>Legally, no. Emotionally, yes. The uncles have been rehearsing since Diwali.</p></details>
-    <details><summary>Can I skip the Haldi to stay clean?</summary><p>You can try. You will still go home yellow.</p></details>
-    <details><summary>Can I wear red?</summary><p>Red belongs to the bride that day. Every other colour is fair game.</p></details>
-    <details><summary>What should I gift?</summary><p>Your presence is the present. (But if you insist, the couple won't say no.)</p></details>
   </div>
 </section>
 
@@ -1048,16 +977,6 @@ const EXCUSES = [
   ['Mercury is in retrograde.', 'Pandit ji checked. Mercury is also attending.'],
   ['I might be sick that day.', 'We have three doctors in the family. They will find you.'],
   ['I\'ll come for the next one.', 'There is no next one. That\'s the whole point of a wedding.']
-];
-const AUNTY = [
-  'Beta, Ayushi is getting married. YOUR turn when?',
-  'Arre, you\'ve grown so tall! Or have I shrunk?',
-  'So what is your salary package these days?',
-  'Love marriage or arranged? Tell me honestly.',
-  'Have you eaten? Eat more. You look weak.',
-  'Why is the DJ playing English songs?',
-  'I have known Ayushi since she was THIS small.',
-  'Did the groom\'s side bring enough mithai?'
 ];
 /* =================== */
 
@@ -1314,29 +1233,6 @@ $$('.event[data-event]').forEach(card => {
   if (link){ dir.href = link; dir.target = '_blank'; dir.rel = 'noopener'; }
   else { dir.href = '#'; dir.addEventListener('click', e => { e.preventDefault(); toast('Venue reveal loading… the family is still debating banquet halls 🏛️'); }); }
 });
-(function renderVenues(){
-  const wrap = $('#venues'), groups = [];
-  Object.values(CONFIG.events).forEach(ev => {
-    if (!ev.venue && !ev.address) return;
-    const key = (ev.address || ev.venue).toLowerCase();
-    const g = groups.find(x => x.key === key);
-    g ? g.labels.push(ev.label) : groups.push({ key, ev, labels: [ev.label] });
-  });
-  if (!groups.length){
-    wrap.innerHTML = '<div class="venue"><div class="vbody"><div class="for">Coming soon</div><h3>📍 Venue reveal loading…</h3><p>The family is still debating banquet halls. Directions will appear right here.</p></div></div>';
-    return;
-  }
-  wrap.innerHTML = groups.map(({ ev, labels }) => `
-    <div class="venue">
-      ${ev.address ? `<iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to ${esc(ev.venue || ev.address)}" src="https://maps.google.com/maps?q=${encodeURIComponent(ev.address)}&output=embed"></iframe>` : ''}
-      <div class="vbody">
-        <div class="for">${esc(labels.join(' · '))}</div>
-        <h3>${esc(ev.venue || 'Venue')}</h3>
-        ${ev.address ? `<p>${esc(ev.address)}</p>` : ''}
-        ${mapsLink(ev) ? `<a class="pill solid" href="${esc(mapsLink(ev))}" target="_blank" rel="noopener">📍 Open in Google Maps</a>` : ''}
-      </div>
-    </div>`).join('');
-})();
 
 /* ---------- couple quiz ---------- */
 (function quiz(){
@@ -1403,17 +1299,6 @@ $('#excuseBtn').addEventListener('click', () => {
   }, 900);
 });
 
-/* ---------- aunty-o-meter ---------- */
-let lastAunty = -1;
-$('#auntyBtn').addEventListener('click', () => {
-  let i = (Math.random() * AUNTY.length) | 0;
-  if (i === lastAunty) i = (i + 1) % AUNTY.length;
-  lastAunty = i;
-  const q = $('#auntyQuote');
-  q.textContent = `"${AUNTY[i]}"`;
-  q.classList.remove('pop'); void q.offsetWidth; q.classList.add('pop');
-  $('#auntyMeta').textContent = `Probability of being asked this at the wedding: ${90 + ((Math.random() * 10) | 0)}%`;
-});
 
 
 /* ---------- RSVP + share ---------- */
