@@ -58,10 +58,8 @@ body.lit .intro-bg{opacity:1}
 /* 5s after the diya is lit, the arch fades away so the Shiv–Parvati painting is fully visible ("Scroll down" stays) */
 .arch-wrap{transition:opacity 1.6s ease, transform 1.6s ease}
 body.paintview .arch-wrap{opacity:0;transform:scale(.96);pointer-events:none}
-@keyframes paintPan{from{background-position:5% 0}to{background-position:12% 0}}
-@media (max-aspect-ratio: 1/1){ body.pan .intro-bg::before{animation:paintPan 6s ease-in-out .3s both} }
 /* portrait phones: slide the painting so Shiv & Parvati sit beside / above the arch */
-@media (max-aspect-ratio: 1/1){ .intro-bg::before{background-position:5% 0} .intro-bg::after{background:linear-gradient(180deg,rgba(45,12,18,.15) 0%,rgba(70,22,14,.2) 45%,rgba(40,10,12,.55) 100%)} }
+@media (max-aspect-ratio: 1/1){ .intro-bg::before{background-position:12% 0} .intro-bg::after{background:linear-gradient(180deg,rgba(45,12,18,.15) 0%,rgba(70,22,14,.2) 45%,rgba(40,10,12,.55) 100%)} }
 .scroll-hint{text-shadow:0 1px 3px rgba(20,6,10,.9), 0 0 14px rgba(20,6,10,.7)}
 body.lit .intro::after{opacity:1}
 .arch-wrap{position:relative;z-index:1;height:70vh;height:min(70svh,135vw);aspect-ratio:300/460}
@@ -1164,8 +1162,8 @@ function lightDiya(){
   };
   setTimeout(openUp, 1700);
   // after 5 seconds the arch (names, date, fort) fades away so the Shiv–Parvati painting is fully seen;
-  // "Scroll down" stays. On phones the painting also glides from Shiv to Parvati & Ganesh.
-  setTimeout(() => document.body.classList.add('paintview', 'pan'), 5000);
+  // "Scroll down" stays. The painting itself stays still.
+  setTimeout(() => document.body.classList.add('paintview'), 5000);
 }
 // ---------- sky lanterns ----------
 function addLanterns(count, fromDiya){
