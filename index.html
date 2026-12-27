@@ -212,6 +212,8 @@ main{position:relative;z-index:1}
   background:rgba(233,196,106,.08);transition:background .25s, transform .25s;cursor:pointer;
 }
 .pill:hover{background:rgba(233,196,106,.2);transform:translateY(-1px)}
+.pill.insta svg{flex-shrink:0}
+.pill.insta:hover{background:linear-gradient(135deg,rgba(254,218,117,.18),rgba(214,41,118,.22),rgba(79,91,213,.18))}
 .pill.solid{background:linear-gradient(135deg,#f0d27f,#d9a441);color:#2a1a05;border-color:transparent;font-weight:600}
 
 /* countdown */
@@ -285,7 +287,7 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
 /* couple quiz */
 .quiz{margin-top:28px;padding:22px 18px;border-radius:20px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
 .quiz-progress{display:flex;gap:6px;justify-content:center;margin-bottom:16px}
-.quiz-progress i{width:26px;height:4px;border-radius:4px;background:rgba(233,196,106,.2)}
+.quiz-progress i{flex:0 1 26px;min-width:8px;height:4px;border-radius:4px;background:rgba(233,196,106,.2)}
 .quiz-progress i.done{background:var(--gold)}
 .quiz-q{font-size:1.25rem;font-weight:600;line-height:1.3;margin-bottom:16px}
 .quiz-opts{display:grid;gap:10px}
@@ -732,9 +734,9 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
   <!-- PHOTOS: put files in the photos/ folder, then swap each
        <div class="ph">…</div> for <img src="photos/1.jpg" alt="Ayushi and Akshay"> -->
   <div class="gallery reveal">
-    <figure class="polaroid"><div class="ph">📸 photo loading… the couple is still choosing their best angle</div><figcaption>the beginning</figcaption></figure>
+    <figure class="polaroid"><img src="Photos/BrideGroomTheBegin-card.jpg" alt="Ayushi and Akshay taking a selfie on a beach at sunset" loading="lazy"><figcaption>the beginning</figcaption></figure>
     <figure class="polaroid"><img src="Photos/Photo2.jpeg" alt="Akshay and Ayushi smiling at each other on a sofa" loading="lazy"><figcaption>the yes</figcaption></figure>
-    <figure class="polaroid"><div class="ph">📸 reserved for the cutest one</div><figcaption>us, always</figcaption></figure>
+    <figure class="polaroid"><img src="Photos/BrideGroom-card.jpg" alt="Akshay hugging Ayushi from behind, both smiling, in front of a flower wall" loading="lazy"><figcaption>us, always</figcaption></figure>
   </div>
 </section>
 
@@ -751,11 +753,11 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
   <div class="events">
     <article class="event haldi reveal" data-event="haldi">
       <div class="icon">🌼</div>
-      <div class="hi">हल्दी · मेहंदी</div>
-      <h3>Haldi &amp; Mehendi</h3>
+      <div class="hi">चौकी · हल्दी · मेहंदी</div>
+      <h3>Chowki, Haldi &amp; Mehendi</h3>
       <div class="when">Thursday · 25 February 2027</div>
       <div class="meta"></div>
-      <p class="fun">Turmeric on the face, henna on the hands, and someone will definitely get dunked in haldi. It might be you.</p>
+      <p class="fun">Heartfelt prayers and blessings, carnival of colours and madness, followed by a night of mehendi, music and mayhem. ✨</p>
       <div class="actions">
         <a class="pill" data-dir>📍 Directions</a>
       </div>
@@ -763,10 +765,10 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
     <article class="event ring reveal" data-event="engagement">
       <div class="icon">💍</div>
       <div class="hi">सगाई</div>
-      <h3>Engagement</h3>
+      <h3>Engagement Soirée</h3>
       <div class="when">Saturday · 27 February 2027</div>
       <div class="meta"></div>
-      <p class="fun">Rings will be exchanged. Hands will be shaky. Every single phone will be out.</p>
+      <p class="fun">Where love takes centre stage, the performances steal the show, and the night makes its own memories. 💍</p>
       <div class="actions">
         <a class="pill" data-dir>📍 Directions</a>
       </div>
@@ -774,10 +776,10 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
     <article class="event shaadi reveal" data-event="wedding">
       <div class="icon">🔥</div>
       <div class="hi">विवाह</div>
-      <h3>The Wedding</h3>
+      <h3>Sundowner Wedding</h3>
       <div class="when">Sunday · 28 February 2027</div>
       <div class="meta"></div>
-      <p class="fun">Seven pheras, one lifetime, and a baraat that will absolutely be running late.</p>
+      <p class="fun">Seven pheras. One lifetime. Zero excuses for a late baraat. The pheras may end, but the after party has no closing time! 🕺</p>
       <div class="actions">
         <a class="pill" data-dir>📍 Directions</a>
       </div>
@@ -817,7 +819,7 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
   <div class="reveal">
     <h2>How Well Do You Know Them?</h2>
     <span class="flourish"></span>
-    <p class="lede">Five questions. No cheating. The bride's family is watching.</p>
+    <p class="lede">Bride vs Groom: eleven questions. No cheating. The bride's family is watching.</p>
   </div>
   <div class="quiz reveal" id="quizBox"></div>
 </section>
@@ -883,7 +885,10 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
     <p class="caps">25 – 28 February 2027</p>
     <div class="actions" style="margin-top:22px">
       <a class="pill solid" id="rsvpBtn" href="#">💌 RSVP on WhatsApp</a>
-      <button class="pill" id="shareBtn" type="button">🔗 Share the invite</button>
+      <a class="pill insta" href="https://www.instagram.com/shi_and_shay/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg>
+        Follow @shi_and_shay
+      </a>
     </div>
     <div class="hashtag">#Shi&amp;Shay</div>
   </div>
@@ -931,22 +936,36 @@ const CONFIG = {
   }
 };
 
-// SAMPLE quiz. `a` = index of the correct option. EDIT ME with real answers.
+// Bride vs Groom quiz (answers from the couple). `a` = index of the correct option.
+const WHO = ['Ayushi 👰', 'Akshay 🤵', 'Both 💞'];
 const QUIZ = [
-  { q: 'Who takes longer to get ready?', o: ['Ayushi', 'Akshay', 'Both. They\'ll be late together.'], a: 0,
-    yes: 'Correct. Akshay has already aged two years waiting.', no: 'Have you MET Ayushi?' },
-  { q: 'Ayushi\'s ultimate comfort food?', o: ['Maggi at 2 AM', 'Golgappe, no limit', 'Chai. Always chai.'], a: 1,
-    yes: 'Yes! The golgappa counter guy already knows her name.', no: 'Close, but the golgappe would be offended.' },
-  { q: 'Who is most likely to cry at the pheras?', o: ['Ayushi', 'Akshay', 'Papa, obviously'], a: 2,
-    yes: 'Tissues have already been placed in Papa\'s pocket.', no: 'Nope. Papa has been tearing up since the roka.' },
-  { q: 'Who will win the first argument as a married couple?', o: ['Ayushi', 'Akshay', 'Mummy will decide'], a: 0,
-    yes: 'Correct. Akshay has been briefed.', no: 'Bold. Very bold. Akshay disagrees too (quietly).' },
-  { q: 'What will Akshay hear most after the wedding?', o: ['"Where are my keys?"', '"We need to talk."', '"Have you eaten?"'], a: 2,
-    yes: 'Welcome to the family, where food is love.', no: 'Fair guess, but this family speaks fluent "khana khaya?"' }
+  { q: 'Who asked out first or made the first move?', o: WHO, a: 1,
+    yes: 'Correct! Akshay made the first move… and has been making all the right moves since.', no: 'Nope, it was Akshay who made the first move. Brave man.' },
+  { q: "Who's more possessive?", o: WHO, a: 2,
+    yes: 'Both! Equally possessive, equally adorable.', no: "Trick question: they're BOTH possessive. Equally." },
+  { q: "Who's more likely to start an argument?", o: WHO, a: 0,
+    yes: 'Correct. Ayushi starts it. (Akshay just pretends to win it.)', no: 'Nope! Ayushi starts the arguments. Akshay knows better.' },
+  { q: 'Who cleans more?', o: WHO, a: 0,
+    yes: "Yes! Ayushi does the cleaning. Akshay does the 'I was just about to'.", no: "It's Ayushi. Akshay is 'about to' clean. Any minute now." },
+  { q: "Who's more likely to miss the other one more? 🥺", o: WHO, a: 2,
+    yes: 'Both! They miss each other equally (and text about it constantly).', no: 'Both! Neither can go a day without the other.' },
+  { q: "Who's usually caught lying?", o: WHO, a: 1,
+    yes: 'Correct! Akshay gets caught every single time. Poker face: missing.', no: "It's Akshay. His poker face needs serious work." },
+  { q: 'Who apologises first?', o: WHO, a: 1,
+    yes: 'Yes, Akshay says sorry first. Smart man. Very smart man.', no: "It's Akshay. He apologises first, even when he's right." },
+  { q: 'Who is more of a queen? 💅', o: WHO, a: 1,
+    yes: 'Correct! Akshay is the queen. Long live the queen 💅', no: "Plot twist: it's Akshay. The queen energy is real 💅" },
+  { q: "Who's more likely to get lost while travelling?", o: WHO, a: 0,
+    yes: 'Correct! Ayushi + Google Maps = still lost.', no: "It's Ayushi. Even with Google Maps. Especially with Google Maps." },
+  { q: "Who's more likely to act innocent after a mistake?", o: WHO, a: 1,
+    yes: "Correct! Akshay's 'who, me?' face deserves an award.", no: "It's Akshay. That innocent face fools nobody anymore." },
+  { q: 'Who will spoil the kids more? 👀', o: [...WHO, 'Neither 🙅'], a: 3,
+    yes: 'Correct! Neither. These kids are getting rules, routines and zero extra chocolate.', no: 'Neither! Strict parents in the making. Kids, be warned.' }
 ];
 const QUIZ_RESULTS = [
-  [5, 'You basically are family. Front-row seat at the pheras is yours.'],
-  [3, 'Solid! You may sit near the mithai table.'],
+  [10, 'You basically are family. Front-row seat at the pheras is yours.'],
+  [7, 'Solid! You know them well. You may sit near the mithai table.'],
+  [4, 'Not bad! Spend more time with the couple before the wedding 😉'],
   [0, 'Did you even come to the roka? 😅 Study before the wedding.']
 ];
 
@@ -1306,14 +1325,6 @@ $('#rsvpBtn').addEventListener('click', e => {
   e.preventDefault();
   if (!CONFIG.rsvpWhatsApp){ toast('RSVP opens soon. The bride is still finalising the guest list 📝'); return; }
   window.open(`https://wa.me/${CONFIG.rsvpWhatsApp}?text=${encodeURIComponent(CONFIG.rsvpMessage)}`, '_blank', 'noopener');
-});
-$('#shareBtn').addEventListener('click', async () => {
-  const url = location.href.split('#')[0];
-  const data = { title: 'Ayushi & Akshay', text: "You're invited to Ayushi & Akshay's wedding 🪔", url };
-  try {
-    if (navigator.share) await navigator.share(data);
-    else { await navigator.clipboard.writeText(url); toast('Link copied! Spread the word 💌'); }
-  } catch (_) {}
 });
 
 /* ---------- scroll reveal ---------- */
