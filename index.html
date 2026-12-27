@@ -264,7 +264,7 @@ main{position:relative;z-index:1}
 .dress-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
 .dress-row:last-child{border-bottom:0}
 .dress-row h3{font-size:1.15rem;font-weight:600}
-.dress-row h3 span{font-family:var(--hindi);font-weight:400;font-size:.9rem;color:var(--gold);margin-left:6px}
+.dress-row h3 span{font-family:var(--hindi);font-weight:400;font-size:.9rem;color:var(--gold);margin-left:6px;display:inline-block;white-space:nowrap}
 .dress-row p{font-size:.95rem;color:var(--muted);font-style:italic}
 .swatches{display:flex;gap:6px;flex-shrink:0}
 .swatches i{width:22px;height:22px;border-radius:50%;border:1.5px solid rgba(255,255,255,.7);box-shadow:0 2px 6px rgba(0,0,0,.3)}
@@ -275,6 +275,8 @@ main{position:relative;z-index:1}
 @media (min-width:560px){.families{grid-template-columns:1fr 1fr}}
 .families h3{font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:6px}
 .families p{font-size:1.15rem}
+.fam-names{list-style:none;margin:10px 0 0;padding:0}
+.fam-names li{font-style:italic;font-size:1.02rem;color:var(--cream);opacity:.85;line-height:1.5;padding:2px 0}
 .blessing{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:6px}
 
 /* finale */
@@ -668,7 +670,7 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
     <h2>The Date</h2>
     <span class="flourish"></span>
     <p class="scratch-hint">✦ Scratch to reveal the date ✦</p>
-    <p class="scratch-joke">No, it's not a lottery ticket. Although Akshay definitely thinks he won one.</p>
+    <p class="scratch-joke">Akshay hit the jackpot. Here's when!</p>
     <div class="scratch-row">
       <div class="scratch-col"><div class="scratch" tabindex="0" aria-label="Scratch card: day"><span class="val">28</span><canvas></canvas></div><span class="caps">Day</span></div>
       <div class="scratch-col"><div class="scratch" tabindex="0" aria-label="Scratch card: month"><span class="val">Feb</span><canvas></canvas></div><span class="caps">Month</span></div>
@@ -694,7 +696,7 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
       <div class="cd-box"><b id="cdM">--</b><small>Mins</small></div>
       <div class="cd-box"><b id="cdS">--</b><small>Secs</small></div>
     </div>
-    <p class="cd-joke">…until Ayushi officially becomes someone else's problem 😌<br><small>(we love you, Ayushi. Mostly.)</small></p>
+    <p class="cd-joke">Until Ayushi becomes Akshay's problem. ❤️</p>
   </div>
 </section>
 
@@ -706,37 +708,32 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
   <div class="reveal">
     <h2>Us, so far</h2>
     <span class="flourish"></span>
-    <p class="lede">A short, highly edited, family-approved version of events.</p>
+    <p class="lede">Every great love story deserves a dramatic retelling.</p>
   </div>
   <div class="timeline">
     <div class="t-item reveal">
-      <span class="when">Chapter one</span>
-      <h3>How it began</h3>
-      <p>Two people, one universe, and a very suspicious amount of "we're just talking" energy.</p>
+      <span class="when">Chapter one · March 2018</span>
+      <h3>The Delhi University dynamics</h3>
+      <p>Two people, one college, a coffee date, and a 9-year-long plot neither saw coming.</p>
     </div>
     <div class="t-item reveal">
-      <span class="when">Chapter two</span>
-      <h3>Meet the family</h3>
-      <p>Samosas were served. Questions were asked. Akshay survived every single uncle.</p>
+      <span class="when">Chapter two · April 2026</span>
+      <h3>Baniya vs. Punjabi</h3>
+      <p>One roka, two families, and a beautiful blend of cultures.</p>
     </div>
     <div class="t-item reveal">
-      <span class="when">Chapter three</span>
-      <h3>The big yes</h3>
-      <p>The question was popped. The answer was yes. The family WhatsApp group hasn't been quiet since.</p>
-    </div>
-    <div class="t-item reveal">
-      <span class="when">28 · 02 · 2027</span>
-      <h3>Forever starts</h3>
-      <p>…and it begins with seven pheras and unlimited gulab jamun.</p>
+      <span class="when">Chapter three · February 2027</span>
+      <h3>The wedding era begins</h3>
+      <p>After years of plot twists, it&rsquo;s finally time for the grand finale.</p>
     </div>
   </div>
 
   <!-- PHOTOS: put files in the photos/ folder, then swap each
        <div class="ph">…</div> for <img src="photos/1.jpg" alt="Ayushi and Akshay"> -->
   <div class="gallery reveal">
-    <figure class="polaroid"><img src="Photos/BrideGroomTheBegin-card.jpg" alt="Ayushi and Akshay taking a selfie on a beach at sunset" loading="lazy"><figcaption>the beginning</figcaption></figure>
+    <figure class="polaroid"><img src="Photos/BrideGroom-card.jpg" alt="Akshay hugging Ayushi from behind, both smiling, in front of a flower wall" loading="lazy"><figcaption>the beginning</figcaption></figure>
     <figure class="polaroid"><img src="Photos/Photo2.jpeg" alt="Akshay and Ayushi smiling at each other on a sofa" loading="lazy"><figcaption>the yes</figcaption></figure>
-    <figure class="polaroid"><img src="Photos/BrideGroom-card.jpg" alt="Akshay hugging Ayushi from behind, both smiling, in front of a flower wall" loading="lazy"><figcaption>us, always</figcaption></figure>
+    <figure class="polaroid"><img src="Photos/BrideGroomTheBegin-card.jpg" alt="Ayushi and Akshay taking a selfie on a beach at sunset" loading="lazy"><figcaption>us, always</figcaption></figure>
   </div>
 </section>
 
@@ -798,15 +795,15 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
   </div>
   <div class="dress reveal">
     <div class="dress-row">
-      <div><h3>Haldi &amp; Mehendi <span>हल्दी</span></h3><p>Bright, sunny and festive. Wear something you don't mind getting a little yellow.</p></div>
+      <div><h3>Chowki, Haldi &amp; Mehendi <span>चौकी · हल्दी · मेहंदी</span></h3><p>Flowers, festivities and a carnival of colours. Come dressed for the fun!</p></div>
       <div class="swatches"><i title="Burnt orange" style="background:#D97B47"></i><i title="Dusty rose pink" style="background:#C96476"></i><i title="Sage / forest green" style="background:#5E7A54"></i></div>
     </div>
     <div class="dress-row">
-      <div><h3>Engagement <span>सगाई</span></h3><p>Evening glam with a bit of sparkle. Main-character energy encouraged.</p></div>
+      <div><h3>Engagement Soirée <span>सगाई</span></h3><p>All things glam, a little sparkle and a night to dazzle.</p></div>
       <div class="swatches"><i title="Burgundy wine" style="background:#722F37"></i><i title="Classic black" style="background:#000000"></i><i title="Royal navy blue" style="background:#172A53"></i></div>
     </div>
     <div class="dress-row">
-      <div><h3>Wedding <span>विवाह</span></h3><p>Traditional and regal. Just don't outshine the bride (you can't anyway).</p></div>
+      <div><h3>Sundowner Wedding <span>विवाह</span></h3><p>A royal affair of traditions, timeless elegance and grand celebrations. Bring your festive best!</p></div>
       <div class="swatches"><i title="Dusty rose" style="background:#D4ADA4"></i><i title="Plum" style="background:#786071"></i><i title="Warm ivory" style="background:#F3E8D5"></i></div>
     </div>
   </div>
@@ -867,8 +864,17 @@ footer{text-align:center;padding:30px 20px 60px;font-size:.85rem;color:var(--mut
     <span class="flourish"></span>
     <p class="blessing">With the blessings of</p>
     <div class="families">
-      <div><h3>The bride's family</h3><p>The Gupta Family</p></div>
-      <div><h3>The groom's family</h3><p>The Sachdeva Family</p></div>
+      <div><h3>The bride's family</h3><p>The Gupta Family</p>
+        <ul class="fam-names">
+          <li>Mrs Vidya Gupta</li>
+          <li>Mrs Pratibha &amp; Mr Amit Gupta</li>
+          <li>Mrs Poonam &amp; Mr Navin Gupta</li>
+          <li>Mrs Vandana &amp; Mr Ruchir Goyal</li>
+        </ul></div>
+      <div><h3>The groom's family</h3><p>The Sachdeva Family</p>
+        <ul class="fam-names">
+          <li>Mrs Kamal &amp; Mr Shyam Lal Sachdeva</li>
+        </ul></div>
     </div>
   </div>
 </section>
@@ -930,9 +936,9 @@ const CONFIG = {
   // Paste each venue's Google Maps share link into `maps` (Maps → Share → Copy link).
   // `address` also powers the embedded map. Same venue for all? Copy it 3 times.
   events: {
-    haldi:      { label: 'Haldi & Mehendi', time: '', venue: '', address: '', maps: '' },
-    engagement: { label: 'Engagement',      time: '', venue: '', address: '', maps: '' },
-    wedding:    { label: 'Wedding',         time: '', venue: '', address: '', maps: '' }
+    haldi:      { label: 'Chowki, Haldi & Mehendi', time: '', venue: 'Hotel Palazzo Inn', address: '', maps: 'https://maps.app.goo.gl/nsbrJ5qiRf8eHbVz9' },
+    engagement: { label: 'Engagement Soirée',time: '', venue: '', address: '', maps: '' },
+    wedding:    { label: 'Sundowner Wedding',time: '', venue: '', address: '', maps: '' }
   }
 };
 
@@ -975,7 +981,7 @@ const SQUAD = {
     { e: '👩‍❤️‍👨', img: 'Photos/BrideMomDad-card.jpg', n: 'Mummy & Papa', r: 'Producers & Directors', p: 'Every detail, every guest, every happy tear of this wedding: lovingly made by them.' },
     { e: '🧑‍💻', img: 'Photos/BrideBrother-card.jpg', n: 'The Brother', r: 'Chief Website Officer', p: 'Single techie, built this invite himself. Now accepting rishtas: biodata available on request 😉' },
     { e: '👯', img: 'Photos/BrideCousins-card.jpg', n: 'The Siblings', r: 'Joota Chupai Ministry', p: 'Will hide the groom\'s shoes. Good luck finding them before the vidaai.' },
-    { e: '👵', img: 'Photos/BrideDadi-card.jpg', n: 'Dadi', r: 'Blessings Department', p: 'Will ask everyone if they have eaten. Twice.' }
+    { e: '👵', img: 'Photos/BrideFamily-card.jpg', n: 'Dadi, Chacha & Chachi', r: 'Blessings & Hospitality Department', p: 'Dadi brings the blessings, Chacha–Chachi bring the energy. Nobody leaves without eating at least twice.' }
   ],
   groom: [
     { e: '👨‍👩‍👦', n: 'Mummy & Papa', r: 'Proud Parents', p: 'Finally getting the daughter they always wanted.' },
